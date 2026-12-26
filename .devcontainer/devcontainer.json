@@ -1,6 +1,6 @@
 {
   "name": "Ubuntu Desktop",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu26.04",
   "features": {
     "ghcr.io/devcontainers/features/desktop-lite:1": {}
   },
